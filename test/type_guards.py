@@ -67,7 +67,7 @@ def valid_compression(compression) -> TypeGuard[CompressionType]:
     }
 
 
-def valid_ncformat(format) -> TypeGuard[NCFormat]:
+def valid_format(format) -> TypeGuard[NCFormat]:
     """Check for a valid `format` argument for opening a Dataset"""
     return format in {
         "NETCDF4",
